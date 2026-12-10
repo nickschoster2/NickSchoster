@@ -102,3 +102,37 @@ section { padding: 4rem 0; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 
 .detail-text h2 { font-size: 1.6rem; margin: 2rem 0 .5rem; }
+
+/* ---------- UX case study page ---------- */
+.intro { padding-top: 0; }
+.case-layout { display: grid; grid-template-columns: 15rem 1fr; gap: 3rem; align-items: start; }
+.toc { position: sticky; top: 5.5rem; font-size: .95rem; }
+.toc p { font: 800 1rem var(--head); margin: 0 0 .5rem; }
+.toc ol { margin: 0; padding-left: 1.2rem; }
+.toc li { margin-bottom: .45rem; line-height: 1.35; }
+.case-body { min-width: 0; }
+.method { padding: 0 0 3.5rem; margin-bottom: 3.5rem; border-bottom: 3px solid var(--line); }
+.method:last-child { border-bottom: 0; }
+.method-num { display: inline-block; margin: 0 0 .75rem; padding: .1rem .7rem; background: var(--coral); color: #fff; font-weight: 700; font-size: .85rem;
+  border: 2px solid var(--line); border-radius: 999px; }
+.method-intro { color: var(--muted); font-size: 1.15rem; }
+.method h3 { font-size: 1.3rem; margin-top: 2rem; }
+.figure { margin: 1.25rem 0; }
+.figure img, .figure-slot { display: block; width: 100%; border: 3px solid var(--line); border-radius: 12px; }
+.figure-slot { display: grid; place-items: center; aspect-ratio: 16/10; text-align: center; padding: 1rem; color: var(--muted);
+  background: repeating-linear-gradient(45deg, transparent 0 12px, rgba(128,128,160,.12) 12px 24px); border-style: dashed; }
+.figure.wide .figure-slot { aspect-ratio: 21/9; }
+.figure code { font-size: .8rem; word-break: break-all; }
+.figure figcaption { margin-top: .4rem; font-size: .9rem; color: var(--muted); }
+.figure-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; }
+.reflection { margin-top: 2.5rem; padding: 1.25rem 1.5rem; background: var(--surface); border: 3px solid var(--line); border-left-width: 10px;
+  border-left-color: var(--blue); border-radius: 12px; }
+.reflection h3 { margin-top: 0; }
+.table-wrap { overflow-x: auto; margin: 1.5rem 0; }
+table { width: 100%; border-collapse: collapse; background: var(--surface); border: 3px solid var(--line); }
+th, td { text-align: left; padding: .7rem 1rem; border-bottom: 2px solid var(--line); vertical-align: top; }
+th { background: var(--blue); color: #fff; font-family: var(--head); }
+@media (max-width: 900px) {
+  .case-layout { grid-template-columns: 1fr; gap: 1rem; }
+  .toc { position: static; background: var(--surface); border: 3px solid var(--line); border-radius: 12px; padding: 1rem 1.25rem; }
+}
